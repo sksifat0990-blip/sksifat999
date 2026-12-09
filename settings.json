@@ -1,1 +1,11 @@
-
+{
+  "server": {
+    "host": "gamerop-1P4A.aternos.me",
+    "port": 32588
+  },
+  "bot": {
+    "username": "SifatBot",
+    "auth": "offline",
+    "autoReconnect": true
+  }
+}
